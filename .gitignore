@@ -5,3 +5,10 @@ __pycache__/
 .env
 .ipynb_checkpoints/
 .DS_Store
+
+# Confidential company datasets
+data/raw.raw/
+data/live_nav_raw.csv
+
+# Local database
+*.db
